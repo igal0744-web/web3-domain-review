@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "official_hostname": "ethereum.example",
+  "candidate_hostname": "ethereum.example.other.example",
+  "hostname_relationship": "outside_supplied_official_hostname",
+  "observations": [
+    {
+      "id": "EMBEDDED_OFFICIAL_HOSTNAME",
+      "evidence": "Official hostname appears as internal labels followed by additional labels."
+    },
+    {
+      "id": "OFFICIAL_LABEL_REUSED",
+      "evidence": "Candidate label 'ethereum' reuses official label 'ethereum'."
+    }
+  ],
+  "source": "Caller-provided hostnames; offline string comparison only.",
+  "assessment": "Requires independent verification. No conclusion about phishing or legitimacy.",
+  "limitations": [
+    "The supplied official hostname must be verified independently.",
+    "No DNS, RDAP, certificate, content, ownership or on-chain evidence was collected.",
+    "Similarity is a triage indicator and may produce false positives or miss deceptive domains.",
+    "A matching hostname or subdomain does not prove that a site is safe."
+  ]
+}
